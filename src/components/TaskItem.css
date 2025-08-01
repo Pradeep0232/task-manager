@@ -1,0 +1,43 @@
+.task-list {
+  background-color: rgba(36, 52, 63, 0.12); /* #24343F with 12% transparency */
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.task {
+  margin-bottom: 1rem;
+  color: white;
+}
+.task button {
+  margin-right: 0.5rem;
+  margin-top: 0.3rem;
+  padding: 0.2rem 0.5rem;
+  border: none;
+  border-radius: 3px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.done-btn {
+
+  background-color: #24343F;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #c1121f;
+  color: white;
+}
+
+.task-text {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #c1121f;
+  opacity: 0.6;
+}
+
